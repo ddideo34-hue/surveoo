@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Earn Online by Completing Surveys</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", Arial, sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #6b7280;
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+
+    .logo-box {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-box img {
+      width: 140px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .steps {
+      margin: 25px 0;
+    }
+
+    .step {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+
+    .step-number {
+      min-width: 28px;
+      height: 28px;
+      background: #2563eb;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .step p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .cta a {
+      display: inline-block;
+      background: #2563eb;
+      color: #ffffff;
+      padding: 16px 28px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .cta a:hover {
+      background: #1e4ed8;
+    }
+
+    .trust {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    .trust span {
+      display: inline-block;
+      margin: 0 6px;
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+
+      <h1>Earn Money by Completing Simple Surveys</h1>
+      <p class="subtitle">
+        Join a trusted survey platform and start earning rewards in your free time.
+      </p>
+
+      <!-- Surveoo Logo Placeholder -->
+      <div class="logo-box">
+        <!-- Replace the image URL below with the real Surveoo logo if you have it -->
+        <img src="data:image/png;base64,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" alt="Surveoo App Logo">
+      </div>
+
+      <!-- Instructions -->
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <p>
+            Click the <strong>Get Started</strong> button below. You will be taken to a trusted app and site directory.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <p>
+            Look for an app or site called <strong>Surveoo</strong> in the list.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <p>
+            Click the button beside <strong>Surveoo</strong> to register for free.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <p>
+            Complete surveys and start earning rewards online.
+          </p>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="cta">
+        <a href="https://applocked.org/cl/i/krr7q8">
+          Get Started Now
+        </a>
+      </div>
+
+      <!-- Trust Signals -->
+      <div class="trust">
+        <span>✔ Free to Join</span>
+        <span>✔ No Experience Needed</span>
+        <span>✔ Available Worldwide</span>
+      </div>
+
+      <div class="footer-note">
+        This page is for informational purposes only. Earnings depend on availability and participation.
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
